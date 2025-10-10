@@ -19,18 +19,8 @@ layout: homepage
 <!-- Awards Section -->
 {% include_relative _includes/awards.md %}
 
-<!-- Talks Section -->
-<!-- {% include_relative _includes/talks.md %} -->
-<!-- Collaboration Section -->
-<!-- {% include_relative _includes/collaboration.md %} -->
+
 
 <!-- Services Section -->
-<!-- {% include_relative _includes/services.md %} -->
+{% include_relative _includes/services.md %}
 
-<!-- Resources Section -->
-<!-- {% include_relative _includes/resources.md %} -->
-
-<!-- Style Section -->
-<!-- {% include_relative style.md %} -->
-
-<!--  -->
