@@ -12,12 +12,12 @@ affiliation_link: https://hkust-gz.edu.cn/
 subaffiliation_link: https://hkust-gz.edu.cn/academics/information-hub/ai-thrust
 email: kanec9707@gmail.com
 address: Guangzhou, China
-address_link: https://maps.app.goo.gl/3jBB9ohGk41pPweU6
+# address_link: https://maps.app.goo.gl/3jBB9ohGk41pPweU6
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: "Kanghao Chen, 3D reconstruction, event-based vision, AI Thrust, HKUST (GZ)"
-description: "Kanghao Chen is a Ph.D. student at HKUST (Guangzhou) focusing on event-guided 3D/4D scene reconstruction, bio-inspired vision, and machine learning."
+description: "Kanghao Chen is a Ph.D. student at HKUST (Guangzhou)."
 canonical: https://khao123.github.io/
 
 # Links
