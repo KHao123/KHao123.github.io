@@ -1,4 +1,4 @@
-<h2 id="publications" style="margin: 2px 0px -15px;">Publications</h2>
+<h2 id="publications" style="margin: 2px 0px -15px;">Selected Publications</h2>
 
 <div class="publications">
 <ol class="bibliography">
@@ -42,7 +42,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="#">EVDiffuser: Event-Guided Consistent Video Reconstruction with Modality-Agnostic Diffusion Framework</a></div>
     <div class="author"><strong>Kanghao Chen</strong>*, Zixin Zhang*, Guoqiang Liang, Lutao Jiang, Zeyu Wang, Ying-Cong Chen</div>
-    <div class="periodical"><em>Conference on Neural Information Processing Systems (NeurIPS), 2025.</em></div>
+    <div class="periodical"><em>The Conference on Neural Information Processing Systems (NeurIPS), 2025.</em></div>
   </div>
 </div>
 </li>
@@ -87,7 +87,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="#">LaSe-E2V: Towards Language-guided Semantic-Aware Event-to-Video Reconstruction</a></div>
     <div class="author"><strong>Kanghao Chen</strong>, Hangyu Li, JiaZhou Zhou, Zeyu Wang, Lin Wang</div>
-    <div class="periodical"><em>Conference on Neural Information Processing Systems (NeurIPS), 2024.</em></div>
+    <div class="periodical"><em>The Conference on Neural Information Processing Systems (NeurIPS), 2024.</em></div>
   </div>
 </div>
 </li>
@@ -186,7 +186,7 @@
 <li>
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/imbalance_2021.png" class="teaser img-fluid z-depth-1">
+    <img src="assets/img/imbalance_2021.jpg" class="teaser img-fluid z-depth-1">
     <abbr class="badge">MICCAI</abbr>
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">

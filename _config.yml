@@ -4,13 +4,13 @@ url: "https://khao123.github.io"
 title: Kanghao Chen
 # subtitle:
 position: Ph.D. Student
-subposition: AI Thrust, Information Hub
+# subposition: AI Thrust, Information Hub
 subposition_link: https://hkust-gz.edu.cn/academics/information-hub
-affiliation: HKUST (Guangzhou)
+affiliation: The Hong Kong University of Science and Technology
 # subaffiliation: 
 affiliation_link: https://hkust-gz.edu.cn/
 subaffiliation_link: https://hkust-gz.edu.cn/academics/information-hub/ai-thrust
-email: kanec9707@gmail.com
+email: kchen879@connect.hkust-gz.edu.cn
 address: Guangzhou, China
 # address_link: https://maps.app.goo.gl/3jBB9ohGk41pPweU6
 
@@ -31,7 +31,7 @@ github_link: https://github.com/KHao123
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
 avatar: ./assets/img/author.jpg
-# logo: ./assets/img/logo.png
+# logo: ./assets/img/logo_hkust.png
 favicon: ./assets/img/logo_hkust.png
 favicon_dark: ./assets/img/logo_hkust.png
 
