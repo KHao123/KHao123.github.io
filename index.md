@@ -25,12 +25,12 @@ layout: homepage
 <!-- {% include_relative _includes/collaboration.md %} -->
 
 <!-- Services Section -->
-{% include_relative _includes/services.md %}
+<!-- {% include_relative _includes/services.md %} -->
 
 <!-- Resources Section -->
 <!-- {% include_relative _includes/resources.md %} -->
 
 <!-- Style Section -->
-{% include_relative style.md %}
+<!-- {% include_relative style.md %} -->
 
 <!--  -->
