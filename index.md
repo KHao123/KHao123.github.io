@@ -5,6 +5,11 @@ layout: homepage
 <!-- About Me Section -->
 {% include_relative _includes/aboutme.md %}
 
+
+
+<!-- Projects Section -->
+{% include_relative _includes/publications.md %}
+
 <!-- Education & Research Section -->
 {% include_relative _includes/education_research.md %}
 
@@ -14,19 +19,16 @@ layout: homepage
 <!-- Awards Section -->
 {% include_relative _includes/awards.md %}
 
-<!-- Projects Section -->
-{% include_relative _includes/projects.md %}
-
 <!-- Talks Section -->
-{% include_relative _includes/talks.md %}
+<!-- {% include_relative _includes/talks.md %} -->
 <!-- Collaboration Section -->
-{% include_relative _includes/collaboration.md %}
+<!-- {% include_relative _includes/collaboration.md %} -->
 
 <!-- Services Section -->
 {% include_relative _includes/services.md %}
 
 <!-- Resources Section -->
-{% include_relative _includes/resources.md %}
+<!-- {% include_relative _includes/resources.md %} -->
 
 <!-- Style Section -->
 {% include_relative style.md %}

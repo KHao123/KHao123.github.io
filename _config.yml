@@ -1,39 +1,39 @@
-url: "hanchaozhang.xyz "
-# baseurl: Hanchao-Zhang.github.io
+url: "https://khao123.github.io"
+# baseurl: 
 # Basic Information
-title: Hanchao Zhang
+title: Kanghao Chen
 # subtitle:
-position: Research Scientist
-# subposition: Chair of the Chinese Student and Scholar Association (CSSA)
-subposition_link: https://nyu-medicine-cssa.github.io
-affiliation: Google LLC
-# subaffiliation: Grossman School of Medicine
-affiliation_link: https://about.google/
-subaffiliation_link: https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/
-email: Hanchao.Zhang@nyu.edu
-address: 100 Bayview Dr, Mountain View, CA 94043
-address_link: https://goo.gl/maps/aQZfmiKjQmqbDsVY9
+position: Ph.D. Student
+subposition: AI Thrust, Information Hub
+subposition_link: https://hkust-gz.edu.cn/academics/information-hub
+affiliation: HKUST (Guangzhou)
+# subaffiliation: 
+affiliation_link: https://hkust-gz.edu.cn/
+subaffiliation_link: https://hkust-gz.edu.cn/academics/information-hub/ai-thrust
+email: kanec9707@gmail.com
+address: Guangzhou, China
+address_link: https://maps.app.goo.gl/3jBB9ohGk41pPweU6
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: "Kanghao Chen, 3D reconstruction, event-based vision, AI Thrust, HKUST (GZ)"
+description: "Kanghao Chen is a Ph.D. student at HKUST (Guangzhou) focusing on event-guided 3D/4D scene reconstruction, bio-inspired vision, and machine learning."
+canonical: https://khao123.github.io/
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/citations?user=bePCCD8AAAAJ&hl=en
-# cv_link: assets/files/HanchaoZhangCV.pdf
-github_link: https://github.com/Hanchao-Zhang
-linkedin: https://www.linkedin.com/in/hanchao-ted-zhang-670105b7/?locale=en_US
-twitter: https://twitter.com/tedddddy_zhang
+google_scholar: https://scholar.google.com/citations?user=IwvcylUAAAAJ
+# cv_link: 
+github_link: https://github.com/KHao123
+# linkedin: 
+# twitter: 
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
-avatar: ./assets/img/avatar2.png
+avatar: ./assets/img/avatar.png
 # logo: ./assets/img/logo.png
-favicon: ./assets/img/favicon.png
-favicon_dark: ./assets/img/favicon-dark.png
+favicon: ./assets/img/logo_hkust.png
+favicon_dark: ./assets/img/logo_hkust.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
@@ -41,7 +41,7 @@ enable_footnote: false
 
 # Google Analytics ID
 # Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
+google_analytics: 
 
 # Use this project as a remote theme for GitHub Pages
 # See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll

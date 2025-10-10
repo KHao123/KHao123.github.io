@@ -1,4 +1,6 @@
 
 ## Awards
 
-- **[May. 2023]** <a href="https://gsas.nyu.edu/admissions/financial-aid/graduate-school-fellowships-and-assistantships.html" target="_blank">_MacCracken Awards_</a> for outstanding research and activities
+- **2019-2020** National Scholarship
+- **2016-2017** First Prize Scholarship
+- **2020-2022** Second Prize Scholarship

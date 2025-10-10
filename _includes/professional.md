@@ -3,25 +3,37 @@
   <h2>Professional Experiences</h2>
   <div class="timeline-line"></div>
 
-  <!-- Current role at Google -->
+  <!-- Ph.D. research -->
   <div class="timeline-entry">
-    <div class="year-circle">2025</div>
+    <div class="year-circle">2023</div>
     <div class="entry-content">
-      <h3><i class="fas fa-briefcase"></i> Research Data Scientist, Google</h3>
+      <h3><i class="fas fa-flask"></i> Ph.D. Researcher, HKUST (Guangzhou)</h3>
       <ul>
-        <li>Apply statistical methods to analyze complex strategic questions</li>
-        <li>Optimize decision-making processes across company initiatives</li>
+        <li>Investigating event-guided 3D/4D scene reconstruction and generation</li>
+        <li>Collaborating with Prof. Yingcong Chen and Prof. Zeyu Wang on bio-inspired vision</li>
       </ul>
     </div>
   </div>
 
-  <!-- Ph.D. research experience -->
+  <!-- SenseTime experience -->
   <div class="timeline-entry">
-    <div class="year-circle">2024</div>
+    <div class="year-circle">2022</div>
     <div class="entry-content">
-      <h3><i class="fas fa-graduation-cap"></i> Ph.D. Research, NYU</h3>
+      <h3><i class="fas fa-briefcase"></i> Algorithm Researcher, SenseTime</h3>
       <ul>
-        <li>Supervised by Prof. Thaddeus Tarpey</li>
+        <li>Developed event-based perception algorithms for robust vision under challenging conditions</li>
+        <li>Worked with cross-functional teams to transfer research into product-ready pipelines</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- NetEase experience -->
+  <div class="timeline-entry">
+    <div class="year-circle">2021</div>
+    <div class="entry-content">
+      <h3><i class="fas fa-briefcase"></i> Research Intern, NetEase Games</h3>
+      <ul>
+        <li>Explored computer vision techniques for interactive entertainment scenarios</li>
       </ul>
     </div>
   </div>
