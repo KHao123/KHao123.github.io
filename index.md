@@ -2,22 +2,16 @@
 layout: homepage
 ---
 
-<!-- About Me Section -->
 {% include_relative _includes/aboutme.md %}
 
 
 
-<!-- Projects Section -->
 {% include_relative _includes/publications.md %}
 
-<!-- Education & Research Section -->
-<!-- {% include_relative _includes/education_research.md %} -->
 
-<!-- Professional Experience Section -->
+
 {% include_relative _includes/professional.md %}
 
-<!-- Awards Section -->
-<!-- {% include_relative _includes/awards.md %} -->
 
 ## Education Experience
 - **2023.09 - Present** Ph.D. in Computer Science, HKUST (Guangzhou), China

@@ -19,9 +19,10 @@
   <div class="timeline-entry">
     <div class="year-circle">July. 2025 -  Oct. 2025</div>
     <div class="entry-content">
-      <h3><i class="fas fa-briefcase"></i> Algorithm Intern, Knowin</h3>
+      <h3><i class="fas fa-briefcase"></i> Algorithm Intern, Knowin (Early Startup)</h3>
       <ul>
-        <li>Working on VLM post-training for embodied brain (KnowinBrain). </li>
+        <li>Developing VLM post-training for the Embodied Brain (KnowinBrain).</li>
+        <li>Building foundational infrastructure for data processing, model training, and evaluation.</li>
       </ul>
     </div>
   </div>
