@@ -26,6 +26,7 @@
 
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/publications.css">
+  <link rel="stylesheet" href="./assets/css/custom.css">
 
 </head>
 
@@ -53,6 +54,9 @@
       {% endif %}
 
       <h1>{{ site.title }}</h1>
+      {% if site.name_cn %}
+      <img class="name-cn" src="{{ site.name_cn }}" alt="{{ site.title }} in Chinese" />
+      {% endif %}
       {% if site.subtitle %}
       <h3>{{ site.subtitle }}</h3>
       {% endif %}

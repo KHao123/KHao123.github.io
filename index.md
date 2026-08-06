@@ -4,7 +4,9 @@ layout: homepage
 
 {% include_relative _includes/aboutme.md %}
 
-
+<blockquote>
+I am currently <strong>on the job market</strong> and open to research or engineering opportunities in multimodal AI. Please feel free to reach out by <a href="mailto:{{ site.email }}">email</a>.
+</blockquote>
 
 {% include_relative _includes/publications.md %}
 
@@ -13,20 +15,14 @@ layout: homepage
 {% include_relative _includes/professional.md %}
 
 
-## Education Experience
-- **2023.09 - Present** Ph.D. in Computer Science, HKUST (Guangzhou), China
-- **2020.09 - 2022.06** M.Eng. in Computer Technology, Sun Yat-sen University, China
-- **2016.09 - 2020.06** B.Eng. in Computer Science and Technology, Jinan University, China
+{% include_relative _includes/education.md %}
 
 ## Awards
 
 - **2019-2020** National Scholarship
-- **2016-2017** First Prize Scholarship
-- **2020-2022** Second Prize Scholarship
-
-
+- **2020-2022** Second Prize School Scholarship
+- **2016-2017** First Prize School Scholarship
 
 ## Professional Services
-- **Reviewer**: CVPR, ICCV, NeurIPS, AAAI, MICCAI, TMM
-- **Teaching Assistant**:  INFH5000 (2024 Fall), AIAA6780 (2025 Spring) at HKUST(GZ), Neural Network
-(2021 Spring) at SYSU
+- **Reviewer**: CVPR, ICCV, ECCV, NeurIPS, ICLR, AAAI, MICCAI, TMM
+- **Teaching Assistant**: INFH5000 (2024 Fall) and AIAA6780 (2025 Spring) at HKUST (Guangzhou); Neural Network (2021 Spring) at SYSU

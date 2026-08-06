@@ -3,23 +3,23 @@
   <h2>Research Experiences</h2>
   <div class="timeline-line"></div>
 
-  <!-- Ph.D. research -->
-  <!-- <div class="timeline-entry">
-    <div class="year-circle">2023</div>
+  <!-- ByteDance Seed experience -->
+  <div class="timeline-entry">
+    <div class="year-circle">Dec. 2025 -  Present</div>
     <div class="entry-content">
-      <h3><i class="fas fa-flask"></i> Ph.D. Researcher, HKUST (Guangzhou)</h3>
+      <h3><i class="fas fa-briefcase"></i> ByteDance Seed<span class="role">, Intern</span></h3>
       <ul>
-        <li>Investigating event-guided 3D/4D scene reconstruction and generation</li>
-        <li>Collaborating with Prof. Yingcong Chen and Prof. Zeyu Wang on bio-inspired vision</li>
+        <li>Working on multimodal generation and world models.</li>
+        <li>Building multimodal data pipelines and data scaling, and post-training models on the resulting data.</li>
       </ul>
     </div>
-  </div> -->
+  </div>
 
   <!-- Knowin experience -->
   <div class="timeline-entry">
     <div class="year-circle">July. 2025 -  Oct. 2025</div>
     <div class="entry-content">
-      <h3><i class="fas fa-briefcase"></i> Algorithm Intern, Knowin (Early Startup)</h3>
+      <h3><i class="fas fa-briefcase"></i> <a href="http://knowinai.com/" target="_blank">Knowin</a><span class="role">, Intern</span></h3>
       <ul>
         <li>Developing VLM post-training for the Embodied Brain (KnowinBrain).</li>
         <li>Building foundational infrastructure for data processing, model training, and evaluation.</li>
@@ -31,21 +31,11 @@
   <div class="timeline-entry">
     <div class="year-circle">July. 2022 -  May. 2023</div>
     <div class="entry-content">
-      <h3><i class="fas fa-briefcase"></i> Algorithm Researcher, SenseTime</h3>
+      <h3><i class="fas fa-briefcase"></i> SenseTime AI Lab<span class="role">, Researcher</span></h3>
       <ul>
-        <li>Working on 3D pose estimation and face reconstruction.</li>
+        <li>Working on human-centric foundation models, including 3D pose estimation and face reconstruction.</li>
       </ul>
     </div>
   </div>
 
-  <!-- NetEase experience -->
-  <div class="timeline-entry">
-    <div class="year-circle">July. 2021 -  Sep. 2021</div>
-    <div class="entry-content">
-      <h3><i class="fas fa-briefcase"></i> Research Intern, NetEase Games</h3>
-      <ul>
-        <li>Explored the 3D pose estimation and learning-based character animation methods.</li>
-      </ul>
-    </div>
-  </div>
 </div>
