@@ -129,6 +129,10 @@ section blockquote {
 .publications ol.bibliography li .teaser {
   height: 118px;
   width: 258px;
+  object-fit: contain;
+  background-color: #ffffff;
+  padding: 4px;
+  box-sizing: border-box;
   border-radius: 8px;
   border: 1px solid var(--rule);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.13);

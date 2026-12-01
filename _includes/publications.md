@@ -8,6 +8,21 @@
 <li>
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/img/evhuman.jpg" class="teaser img-fluid z-depth-1">
+    <abbr class="badge">TIP</abbr>
+  </div>
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title"><a href="https://ieeexplore.ieee.org/document/11814426">EvHuman: Learning Continuous Space-Pose Neural Field of Human in Motion from a Static Event Camera</a></div>
+    <div class="author"><strong>Kanghao Chen</strong>, Xu Zheng, Zeyu Wang, Lin Wang&dagger;</div>
+    <div class="periodical"><em>IEEE Transactions on Image Processing (TIP), 2026.</em></div>
+  </div>
+</div>
+</li>
+<br>
+
+<li>
+<div class="pub-row">
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/img/dualcam.png" class="teaser img-fluid z-depth-1">
     <abbr class="badge">ECCV</abbr>
   </div>
@@ -74,7 +89,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://ieeexplore.ieee.org/document/11052769">ExFMan: Rendering 3D Dynamic Humans with Hybrid Monocular Blurry Frames and Events</a></div>
     <div class="author"><strong>Kanghao Chen</strong>, Zeyu Wang, Lin Wang&dagger;</div>
-    <div class="periodical"><em>IEEE Robotics and Automation Letters (RAL), 2025.</em></div>
+    <div class="periodical"><em>IEEE Robotics and Automation Letters (RAL), 2025; ICRA, 2026.</em></div>
   </div>
 </div>
 </li>
@@ -118,7 +133,7 @@
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://ieeexplore.ieee.org/document/10026863/">PCCT: Progressive Class-Center Triplet Loss for Imbalanced Medical Image Classification</a></div>
-    <div class="author"><strong>Kanghao Chen</strong>*, Weixian Lei*, Rong Zhang, Ruixuan Wang&dagger;, and Wei-Shi Zheng</div>
+    <div class="author"><strong>Kanghao Chen</strong>*, Weixian Lei*, Rong Zhang, Ruixuan Wang&dagger;, Wei-Shi Zheng</div>
     <div class="periodical"><em>IEEE Journal of Biomedical and Health Informatics (JBHI), 2023.</em></div>
   </div>
 </div>
@@ -133,7 +148,7 @@
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://ieeexplore.ieee.org/document/9860019/">Improving Class Balancing at Both Feature Extractor and Classifier Head</a></div>
-    <div class="author"><strong>Kanghao Chen</strong>*, Huijuan Lu*, Ruixuan Wang&dagger;, and Wei-Shi Zheng</div>
+    <div class="author"><strong>Kanghao Chen</strong>*, Huijuan Lu*, Ruixuan Wang&dagger;, Wei-Shi Zheng</div>
     <div class="periodical"><em>IEEE International Conference on Multimedia and Expo (ICME), 2022.</em></div>
   </div>
 </div>
@@ -148,7 +163,7 @@
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://link.springer.com/chapter/10.1007/978-3-030-87240-3_39">Alleviating Data Imbalance Issue with Perturbed Input During Inference</a></div>
-    <div class="author"><strong>Kanghao Chen</strong>*, Yifan Mao*, Huijuan Lu, Chenghua Zeng, Ruixuan Wang&dagger;, and Wei-Shi Zheng</div>
+    <div class="author"><strong>Kanghao Chen</strong>*, Yifan Mao*, Huijuan Lu, Chenghua Zeng, Ruixuan Wang&dagger;, Wei-Shi Zheng</div>
     <div class="periodical"><em>International Conference on Medical Image Computing and Computer-Assisted Intervention (MICCAI), 2021.</em></div>
   </div>
 </div>
@@ -176,7 +191,7 @@
   function render(collapsed) {
     list.classList.toggle('collapsed', collapsed);
     btn.setAttribute('aria-expanded', String(!collapsed));
-    btn.textContent = collapsed ? 'Show all ' + items.length + ' publications' : 'Show fewer';
+    btn.textContent = collapsed ? 'Show more' : 'Show fewer';
   }
 
   btn.addEventListener('click', function () {

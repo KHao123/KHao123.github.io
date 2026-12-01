@@ -17,7 +17,7 @@ address: Guangzhou, China
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: "Kanghao Chen, multimodal generation, world model, video generation, data pipeline, embodied AI, event-based vision, 3D reconstruction, AI Thrust, HKUST (GZ)"
-description: "Kanghao Chen is a final-year Ph.D. student at HKUST (Guangzhou), working on multimodal generation, embodied intelligence, and visual foundation models."
+description: "Kanghao Chen is a final-year Ph.D. student at HKUST (Guangzhou), working on multimodal generation, world models, embodied intelligence, and visual foundation models."
 canonical: https://khao123.github.io/
 
 # Links
@@ -34,8 +34,8 @@ avatar: ./assets/img/author.jpg
 # Calligraphic Chinese name shown under the English name in the sidebar
 name_cn: ./assets/img/name-cn.png
 # logo: ./assets/img/logo_hkust.png
-favicon: ./assets/img/logo_hkust.png
-favicon_dark: ./assets/img/logo_hkust.png
+favicon: ./assets/img/favicon.png
+favicon_dark: ./assets/img/favicon.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
