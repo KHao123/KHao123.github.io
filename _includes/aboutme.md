@@ -6,9 +6,3 @@ I am a final-year Ph.D. student at the AI Thrust (Information Hub) of <a href="h
 <!-- My research focuses on 3D reconstruction and generation, bio-inspired vision, machine learning, and medical image analysis. I am particularly interested in building event-guided perception systems and am currently exploring 3D/4D scene reconstruction and generation with multimodal sensing. -->
 
 <!-- I am always excited to collaborate on related topics—feel free to reach out if our interests align. -->
-
-My work centers on **multimodal generation** and **world models**, and extends to embodied intelligence and visual foundation models:
-- **Multimodal Generation & World Models**: Data Pipeline Design, Construction and Validation, Post-training.
-- **Embodied Brain**: Agentic Pipeline Design, Post-training.
-- **Visual Foundation Models**: Video, 3D, Event-Based Vision.
-
